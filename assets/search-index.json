@@ -1,0 +1,590 @@
+[
+ {
+  "title": "Pipe Repair",
+  "url": "/services/pipe-repair/",
+  "category": "Pipe Services",
+  "description": "Pipe repair covers finding and fixing damaged water supply and drainage pipes before a small defect becomes water damage.",
+  "keywords": "Visible drips, damp patches or staining below or around a pipe run A drop in water pressure at one fixture or across the home Hissing, banging or gurgling sounds from walls or floors Localised repair Joint and fitting renewal Section replacement Temporary isolation"
+ },
+ {
+  "title": "Pipe Replacement",
+  "url": "/services/pipe-replacement/",
+  "category": "Pipe Services",
+  "description": "Pipe replacement means removing worn, corroded or undersized pipework and installing new pipe in a suitable modern material.",
+  "keywords": "Repeated leaks at different points on the same pipe run Rusty or discoloured water from older metal pipework Persistently low pressure caused by internal scale build-up Partial re-pipe Full re-pipe Material choice Access planning"
+ },
+ {
+  "title": "Burst Pipe Repair",
+  "url": "/services/burst-pipe-repair/",
+  "category": "Pipe Services",
+  "description": "A burst pipe releases water quickly and can damage floors, ceilings and electrics within minutes.",
+  "keywords": "Water spraying or pouring from a pipe, wall or ceiling A sudden loss of pressure across the home Loud banging followed by the sound of running water Emergency isolation Cut-out repair Freeze damage checks Drying and making good"
+ },
+ {
+  "title": "Leaking Pipe Repair",
+  "url": "/services/leaking-pipe-repair/",
+  "category": "Pipe Services",
+  "description": "Leaking pipe repair deals with slow drips and weeping joints that are easy to ignore and expensive to leave.",
+  "keywords": "Drips from a joint, valve or flexible connector Green or white mineral deposits around fittings Musty smells from cupboards or under floors Joint resealing Connector replacement Section repair Leak tracing"
+ },
+ {
+  "title": "Frozen Pipe Solutions",
+  "url": "/services/frozen-pipe-solutions/",
+  "category": "Pipe Services",
+  "description": "Frozen pipe solutions cover safe thawing, repairing freeze damage, and insulating vulnerable runs so the problem does not return next winter.",
+  "keywords": "No water, or only a trickle, from a tap on a cold morning Frost visible on an exposed pipe A bulge or split in a pipe after a cold snap Safe thawing Insulation and lagging Rerouting Repair after thaw"
+ },
+ {
+  "title": "Water Line Installation",
+  "url": "/services/water-line-installation/",
+  "category": "Pipe Services",
+  "description": "Water line installation covers new supply pipework from the property boundary or meter to the fixtures inside, and new branches for extensions, bathrooms and.",
+  "keywords": "Building an extension, annex or new bathroom Replacing an old or undersized incoming supply pipe Low flow when several fixtures run at the same time Incoming supply renewal Branch installation Sizing and pressure checks Testing and flushing"
+ },
+ {
+  "title": "Water Heater Installation",
+  "url": "/services/water-heater-installation/",
+  "category": "Water Heaters",
+  "description": "Water heater installation means choosing a system sized for the household, positioning it safely, and connecting water, energy and discharge pipework to.",
+  "keywords": "A new build, extension or added bathroom increasing hot water demand An existing heater that is old, unreliable or undersized Long waits for hot water at distant fixtures Tank systems Tankless systems Sizing assessment Safety components"
+ },
+ {
+  "title": "Water Heater Repair",
+  "url": "/services/water-heater-repair/",
+  "category": "Water Heaters",
+  "description": "Water heater repair covers diagnosing why hot water is missing, inconsistent, noisy or leaking, and fixing the failed component where that is safe and.",
+  "keywords": "No hot water, or water that runs cold quickly Water that is far hotter or cooler than the thermostat setting Rumbling, popping or banging sounds from the tank Heating element or burner faults Sediment flushing Valve and fitting repair Honest repair-versus-replace advice"
+ },
+ {
+  "title": "Water Heater Replacement",
+  "url": "/services/water-heater-replacement/",
+  "category": "Water Heaters",
+  "description": "Water heater replacement is the planned swap of an ageing or failed unit for a correctly sized modern system.",
+  "keywords": "The heater is beyond its expected service life Repeated repairs in a short period Corrosion or moisture around the tank base Like-for-like replacement System change Code and safety updates Removal and disposal"
+ },
+ {
+  "title": "Tank Water Heaters",
+  "url": "/services/tank-water-heaters/",
+  "category": "Water Heaters",
+  "description": "Tank water heaters store a volume of hot water ready for use and suit homes with high peak demand, such as several showers at once.",
+  "keywords": "Running out of hot water at peak times A tank showing rust, moisture or age-related faults Planning capacity for a growing household Capacity choices Recovery rate Insulation and standby loss Maintenance access"
+ },
+ {
+  "title": "Tankless Water Heaters",
+  "url": "/services/tankless-water-heaters/",
+  "category": "Water Heaters",
+  "description": "Tankless water heaters heat water only when a tap opens, so there is no stored volume and no standby loss.",
+  "keywords": "Limited space for a storage tank Wanting hot water that does not run out during long, steady use High standby losses from an old, poorly insulated tank Flow rate sizing Energy supply checks Descaling and filtration Placement and venting"
+ },
+ {
+  "title": "Water Heater Maintenance",
+  "url": "/services/water-heater-maintenance/",
+  "category": "Water Heaters",
+  "description": "Water heater maintenance keeps hot water reliable, efficient and safe.",
+  "keywords": "Rumbling or popping sounds during heating Hot water that smells metallic or looks rusty Longer recovery times than when the unit was new Tank flushing Anode rod checks Safety valve testing Tankless descaling"
+ },
+ {
+  "title": "Emergency Plumbing",
+  "url": "/services/emergency-plumbing/",
+  "category": "Emergency Plumbing",
+  "description": "Emergency plumbing guidance helps you act safely in the first minutes of a burst pipe, major leak or overflow: stop the water, protect people and electrics,.",
+  "keywords": "Water escaping where it should not be, and not stopping A burst or split pipe, or a failed flexible hose Sewage backing up into fixtures Stop the water Protect electrics Contain and document Call a qualified professional"
+ },
+ {
+  "title": "Leak Detection",
+  "url": "/services/leak-detection/",
+  "category": "Emergency Plumbing",
+  "description": "Leak detection finds hidden water loss without tearing the property apart first.",
+  "keywords": "A water meter moving when all outlets are closed Damp patches, peeling paint or musty smells with no visible source Unexplained increases in water use Meter and isolation tests Pressure testing Acoustic detection Thermal imaging"
+ },
+ {
+  "title": "Burst Pipe Emergencies",
+  "url": "/services/burst-pipe-emergencies/",
+  "category": "Emergency Plumbing",
+  "description": "Burst pipe emergencies need a calm sequence: isolate the water, make electrics safe, limit damage, then repair.",
+  "keywords": "Water spraying from a pipe or through a ceiling A sudden drop in pressure with the sound of running water Flooding spreading from a utility area or bathroom Isolate and drain Make it safe Limit damage Repair and check"
+ },
+ {
+  "title": "Overflowing Toilets",
+  "url": "/services/overflowing-toilets/",
+  "category": "Emergency Plumbing",
+  "description": "An overflowing toilet is usually a blockage in the bowl trap or the drain beyond it, sometimes combined with a fill valve that will not stop.",
+  "keywords": "Water rising in the bowl after flushing Gurgling from other fixtures when the toilet flushes Slow drainage from the bowl over several days Stop the flow Clear the blockage Check the drain beyond Renew seals and valves"
+ },
+ {
+  "title": "Water Supply Problems",
+  "url": "/services/water-supply-problems/",
+  "category": "Emergency Plumbing",
+  "description": "Water supply problems range from no water at all to weak flow, discolouration or strange taste.",
+  "keywords": "No water at any fixture Low pressure throughout the home Brown, cloudy or rusty water Check the boundary Internal restrictions Pressure regulation Supplier reporting"
+ },
+ {
+  "title": "Plumbing Troubleshooting",
+  "url": "/services/plumbing-troubleshooting/",
+  "category": "Emergency Plumbing",
+  "description": "Plumbing troubleshooting is a structured way to narrow a symptom to a cause before parts are replaced.",
+  "keywords": "Symptoms that come and go without a clear pattern One fixture behaving differently from the rest Noises such as banging, whistling or gurgling Isolate the scope Check the simple causes Test pressure and flow Record and report"
+ },
+ {
+  "title": "Faucet Installation",
+  "url": "/services/faucet-installation/",
+  "category": "Fixtures & Installation",
+  "description": "Faucet installation covers choosing a tap that suits the sink, water pressure and pipework, then fitting it with sound seals and isolation valves.",
+  "keywords": "A dripping or stiff tap that repair parts no longer fix Low flow from a scaled or worn cartridge Renovating a kitchen or bathroom Compatibility checks Cartridge and valve types Isolation valves Testing and flushing"
+ },
+ {
+  "title": "Sink Installation",
+  "url": "/services/sink-installation/",
+  "category": "Fixtures & Installation",
+  "description": "Sink installation brings together the basin, faucet, waste, trap and supply connections as one watertight system.",
+  "keywords": "Replacing a cracked, stained or undersized sink Kitchen or bathroom renovation Persistent leaks from waste or trap connections Mounting styles Waste and trap fitting Supply connections Sealing and testing"
+ },
+ {
+  "title": "Toilet Installation",
+  "url": "/services/toilet-installation/",
+  "category": "Fixtures & Installation",
+  "description": "Toilet installation covers setting the pan level and sealed to the soil pipe, connecting the cistern or flush system, and proving the flush clears properly.",
+  "keywords": "A cracked pan or cistern Repeated blockages from a poor flush design Leaks at the base or from the cistern connections Soil connection Flush systems Water supply Testing"
+ },
+ {
+  "title": "Shower Installation",
+  "url": "/services/shower-installation/",
+  "category": "Fixtures & Installation",
+  "description": "Shower installation combines water supply, temperature control, drainage and waterproofing.",
+  "keywords": "Replacing a leaking or unreliable shower valve Adding an en-suite or converting a bath to a shower Poor temperature stability during use Valve types Tray, screen and drainage Pressure and flow checks Waterproofing"
+ },
+ {
+  "title": "Bathtub Plumbing",
+  "url": "/services/bathtub-plumbing/",
+  "category": "Fixtures & Installation",
+  "description": "Bathtub plumbing covers the filler, waste and overflow, support and sealing that let a bath fill, hold and drain without leaks.",
+  "keywords": "Replacing a worn or damaged bath Leaks from the waste or overflow assembly Slow drainage from the bath Filler options Waste and overflow Support and levelling Access panels"
+ },
+ {
+  "title": "Kitchen Plumbing",
+  "url": "/services/kitchen-plumbing/",
+  "category": "Fixtures & Installation",
+  "description": "Kitchen plumbing ties together the sink, faucet, dishwasher, washing machine and any filter or boiling-water tap.",
+  "keywords": "Kitchen renovation or layout change Leaks or smells under the sink Adding a dishwasher, filter tap or waste disposal unit Sink and faucet fitting Appliance connections Trap and waste layout Leak protection"
+ },
+ {
+  "title": "Drain Cleaning",
+  "url": "/drainage-sewer/drain-cleaning/",
+  "category": "Drainage & Sewer",
+  "description": "Drain cleaning removes the build-up of hair, grease, soap and debris that narrows pipes and slows drainage.",
+  "keywords": "Water draining slowly from sinks, baths or showers Gurgling sounds as water leaves a fixture Unpleasant smells from plug holes Manual clearing Drain snakes and augers High-pressure jetting Camera inspection"
+ },
+ {
+  "title": "Clogged Drain Repair",
+  "url": "/drainage-sewer/clogged-drain-repair/",
+  "category": "Drainage & Sewer",
+  "description": "Clogged drain repair goes beyond clearing: it fixes the damaged trap, misaligned joint or collapsed section that keeps catching debris.",
+  "keywords": "The same drain blocking again within weeks of clearing Leaks from trap joints when the sink drains A trap or waste pipe that is cracked, sagging or poorly sloped Trap and waste renewal Re-grading pipe runs Joint repair Section replacement"
+ },
+ {
+  "title": "Sewer Line Repair",
+  "url": "/drainage-sewer/sewer-line-repair/",
+  "category": "Drainage & Sewer",
+  "description": "Sewer line repair fixes the underground pipe carrying waste from the property to the public sewer or septic system.",
+  "keywords": "Multiple fixtures draining slowly or backing up together Sewage odours in the garden or near inspection chambers Patches of unusually lush grass over the sewer route Spot repair Pipe lining Root removal and sealing Chamber repair"
+ },
+ {
+  "title": "Sewer Line Replacement",
+  "url": "/drainage-sewer/sewer-line-replacement/",
+  "category": "Drainage & Sewer",
+  "description": "Sewer line replacement is the lasting answer when a line is collapsed, badly displaced or failing along its length.",
+  "keywords": "A collapsed or severely deformed pipe on camera survey Repeated blockages despite cleaning and spot repairs Old clay or pitch-fibre pipe breaking down along its length Open-cut replacement Trenchless methods Route and chamber planning Testing and reinstatement"
+ },
+ {
+  "title": "Sewer Inspection",
+  "url": "/drainage-sewer/sewer-inspection/",
+  "category": "Drainage & Sewer",
+  "description": "Sewer inspection uses a camera pushed through the drain to record its condition from inside.",
+  "keywords": "Buying or selling a property and wanting drain condition evidence Repeat blockages with no obvious cause Suspected root invasion or pipe damage CCTV camera survey Sonar location Condition reporting Pre-purchase surveys"
+ },
+ {
+  "title": "Drain Pipe Installation",
+  "url": "/drainage-sewer/drain-pipe-installation/",
+  "category": "Drainage & Sewer",
+  "description": "Drain pipe installation covers new waste and soil pipework for bathrooms, kitchens, extensions and outbuildings.",
+  "keywords": "Adding a bathroom, en-suite or utility room Moving a kitchen or toilet to a new position Replacing undersized or poorly routed waste pipes Soil and waste sizing Falls and routing Venting Access for maintenance"
+ },
+ {
+  "title": "Stormwater Drainage",
+  "url": "/drainage-sewer/stormwater-drainage/",
+  "category": "Drainage & Sewer",
+  "description": "Stormwater drainage manages rainwater from roofs, drives and paved areas so it does not flood the property or overload foul sewers.",
+  "keywords": "Water pooling against walls after rain Overflowing gutters or downpipes Damp at the base of external walls Gutter and downpipe repair Gullies and channel drains Soakaways Separating systems"
+ },
+ {
+  "title": "Main Water Line Services",
+  "url": "/drainage-sewer/main-water-line-services/",
+  "category": "Drainage & Sewer",
+  "description": "Main water line services cover the underground supply pipe from the boundary or meter into the property.",
+  "keywords": "A meter moving with all outlets closed and no internal leak found Wet or sunken patches along the supply route Low pressure that neighbours do not share Leak location Spot repair Full renewal Stop valve and meter checks"
+ },
+ {
+  "title": "Water Heaters",
+  "url": "/water-systems/water-heaters/",
+  "category": "Water Systems",
+  "description": "Water heaters are the heart of the hot water system: tank or tankless, gas or electric, sized to the household and maintained for safety.",
+  "keywords": "Hot water running out or arriving inconsistently An ageing heater with corrosion or repeat faults Planning a bathroom addition that raises demand Tank systems Tankless systems Installation quality Maintenance"
+ },
+ {
+  "title": "Water Filtration",
+  "url": "/water-systems/water-filtration/",
+  "category": "Water Systems",
+  "description": "Water filtration improves taste, odour and clarity, and protects appliances and pipework from sediment and scale.",
+  "keywords": "Chlorine taste or odour in drinking water Sediment or discolouration at taps Scale build-up on kettles, shower heads and heaters Point-of-use filters Whole-house filtration Water softeners Testing first"
+ },
+ {
+  "title": "Water Pressure Solutions",
+  "url": "/water-systems/water-pressure-solutions/",
+  "category": "Water Systems",
+  "description": "Water pressure solutions diagnose and correct pressure that is too low for comfortable showers or too high for fittings and hoses.",
+  "keywords": "Weak showers and slow-filling baths Pressure dropping when a second outlet opens Banging pipes when taps close quickly Pressure measurement Pressure-reducing valves Booster pumps and accumulators Removing restrictions"
+ },
+ {
+  "title": "Water Supply Systems",
+  "url": "/water-systems/water-supply-systems/",
+  "category": "Water Systems",
+  "description": "Water supply systems cover how water enters, is stored, pressurised and distributed around a property: mains-fed, tank-fed and pumped arrangements each behave.",
+  "keywords": "Planning a renovation that changes water demand A cold water storage tank that is old or uncovered Uneven pressure between floors or fixtures Mains-fed systems Tank-fed systems Pumped systems Isolation and labelling"
+ },
+ {
+  "title": "Hot Water Systems",
+  "url": "/water-systems/hot-water-systems/",
+  "category": "Water Systems",
+  "description": "Hot water systems combine the heater, storage, distribution pipework and controls that deliver safe, consistent hot water.",
+  "keywords": "Long waits for hot water at distant taps Temperature swings when other outlets open Scalding risk at baths and showers Distribution design Recirculation Temperature control System balancing"
+ },
+ {
+  "title": "Water Line Maintenance",
+  "url": "/water-systems/water-line-maintenance/",
+  "category": "Water Systems",
+  "description": "Water line maintenance is the routine checking that keeps supply pipework reliable: valves exercised, insulation intact, pressures sane and small leaks caught.",
+  "keywords": "A stop valve that has not moved in years Insulation missing from pipes in cold spaces Mineral deposits or green staining at joints Valve exercising Insulation checks Hose and connector renewal Meter monitoring"
+ },
+ {
+  "title": "Water System Troubleshooting",
+  "url": "/water-systems/water-system-troubleshooting/",
+  "category": "Water Systems",
+  "description": "Water system troubleshooting works from symptom to cause across supply, pressure, heating and drainage.",
+  "keywords": "Pressure, temperature or flow behaving inconsistently Noises from pipes, tanks or heaters One part of the home affected while the rest is normal Map the symptom Check valves and filters Measure pressure and flow Know the stop points"
+ },
+ {
+  "title": "Tank vs Tankless Water Heaters",
+  "url": "/water-systems/tank-vs-tankless-water-heaters/",
+  "category": "Water Systems",
+  "description": "Tank and tankless water heaters solve the same problem differently: stored hot water ready for peak demand, or on-demand heating with no storage.",
+  "keywords": "Choosing a heater for a new build or major renovation Replacing a failed unit and weighing a system change Running out of hot water at peak times How tank systems behave How tankless systems behave Sizing differences Installation and running cost"
+ },
+ {
+  "title": "Residential Plumbing Projects",
+  "url": "/projects/residential-plumbing/",
+  "category": "Projects",
+  "description": "Residential plumbing projects range from a single bathroom refresh to full re-pipes and heating upgrades.",
+  "keywords": "Planning a bathroom or kitchen renovation Re-piping an older home in stages Adding an en-suite or utility room Survey and scope Sequencing Access and making good Testing and handover"
+ },
+ {
+  "title": "Commercial Plumbing Projects",
+  "url": "/projects/commercial-plumbing/",
+  "category": "Projects",
+  "description": "Commercial plumbing projects serve offices, retail, hospitality and industrial units, where downtime, compliance and maintainability matter as much as.",
+  "keywords": "Fitting out washrooms, kitchens or staff facilities Upgrading water systems in an occupied building Backflow prevention and water hygiene compliance Design and compliance Phased working Maintainability Documentation"
+ },
+ {
+  "title": "Pipe Repair Projects",
+  "url": "/projects/pipe-repair-projects/",
+  "category": "Projects",
+  "description": "Pipe repair projects show how targeted repairs and section replacements restore reliability without rebuilding whole systems.",
+  "keywords": "Tracing and repairing a hidden leak Replacing a corroded section of supply pipe Renewing failed joints and flexible connectors Diagnosis first Material matching Testing Prevention"
+ },
+ {
+  "title": "Water Heater Installation Projects",
+  "url": "/projects/water-heater-installations/",
+  "category": "Projects",
+  "description": "Water heater installation projects cover tank and tankless installs, system changes and capacity upgrades.",
+  "keywords": "Replacing a failed or ageing water heater Switching between tank and tankless systems Increasing capacity for added bathrooms Sizing assessment Safety installation Commissioning Maintenance plan"
+ },
+ {
+  "title": "Drainage Projects",
+  "url": "/projects/drainage-projects/",
+  "category": "Projects",
+  "description": "Drainage projects include new drain runs, sewer repairs, lining and stormwater improvements.",
+  "keywords": "New drains for an extension or outbuilding Sewer lining to seal cracks without full excavation Replacing a collapsed drain section Survey and design Excavation and bedding Testing Reinstatement"
+ },
+ {
+  "title": "Bathroom Plumbing Projects",
+  "url": "/projects/bathroom-plumbing/",
+  "category": "Projects",
+  "description": "Bathroom plumbing projects bring together supply, waste, waterproofing and fixtures in the most water-intensive room in the home.",
+  "keywords": "Full bathroom renovation Converting a bath to a walk-in shower Adding an en-suite to a bedroom First-fix pipework Waterproofing Fixture fitting Finishing checks"
+ },
+ {
+  "title": "Kitchen Plumbing Projects",
+  "url": "/projects/kitchen-plumbing/",
+  "category": "Projects",
+  "description": "Kitchen plumbing projects coordinate sink, faucet, appliances and waste in a tight cabinet run.",
+  "keywords": "Kitchen renovation with a new layout Adding a dishwasher, filter tap or boiling-water tap Moving the sink to an island or new wall Layout and services Appliance connections Trap arrangement Testing under load"
+ },
+ {
+  "title": "Plumbing Maintenance Guides",
+  "url": "/guides/plumbing-maintenance-guides/",
+  "category": "Guides & Resources",
+  "description": "Plumbing maintenance guides collect the routine checks that prevent leaks, blockages and water damage: valves, hoses, drains, heaters and visible pipework.",
+  "keywords": "Setting up a seasonal home maintenance routine Preparing pipework for winter Catching small leaks before they damage finishes Monthly visual checks Seasonal tasks Annual servicing Records"
+ },
+ {
+  "title": "Water Heater Guides",
+  "url": "/guides/water-heater-guides/",
+  "category": "Guides & Resources",
+  "description": "Water heater guides explain tank and tankless systems, sizing, maintenance, common faults and replacement timing in plain language, so decisions are based on.",
+  "keywords": "Choosing between tank and tankless systems Understanding sizing and recovery rates Diagnosing noises, leaks and temperature problems System types Sizing Fault finding Replacement planning"
+ },
+ {
+  "title": "Pipe Repair Guides",
+  "url": "/guides/pipe-repair-guides/",
+  "category": "Guides & Resources",
+  "description": "Pipe repair guides cover leak signs, burst pipe first steps, freeze protection and the repair-versus-replacement decision.",
+  "keywords": "Recognising the signs of hidden pipe damage Knowing what to do in the first minutes of a burst Protecting pipes from freezing Warning signs Emergency steps Materials Decision frameworks"
+ },
+ {
+  "title": "Drainage Guides",
+  "url": "/guides/drainage-guides/",
+  "category": "Guides & Resources",
+  "description": "Drainage guides explain how drains clog, how sewer lines fail, and how camera inspection, jetting, lining and replacement each solve different problems.",
+  "keywords": "Understanding why drains clog repeatedly Recognising sewer line warning signs Choosing between cleaning, lining and replacement Clog causes Inspection Repair options Prevention"
+ },
+ {
+  "title": "Emergency Plumbing Guides",
+  "url": "/guides/emergency-plumbing-guides/",
+  "category": "Guides & Resources",
+  "description": "Emergency plumbing guides set out calm, ordered first steps for burst pipes, major leaks, overflows and sewage back-ups.",
+  "keywords": "A burst pipe or failed hose flooding a room An overflowing toilet that will not stop filling Sewage backing up into fixtures Stop the water Protect people and electrics Limit damage Brief the professional"
+ },
+ {
+  "title": "Water Damage Prevention",
+  "url": "/guides/water-damage-prevention/",
+  "category": "Guides & Resources",
+  "description": "Water damage prevention focuses on stopping plumbing leaks before they soak structures: sound hoses, working valves, insulation, leak detection and prompt.",
+  "keywords": "Preventing pipe leaks through maintenance Identifying hidden water leaks early Understanding how water damages building materials Preventing pipe leaks Identifying hidden leaks Understanding water damage Maintenance checklist"
+ },
+ {
+  "title": "Plumbing Maintenance Checklist",
+  "url": "/guides/plumbing-maintenance-checklist/",
+  "category": "Guides & Resources",
+  "description": "A plumbing maintenance checklist turns good intentions into scheduled checks: stop valve, hoses, traps, heater, drains and visible pipework, each at a.",
+  "keywords": "Building a simple home maintenance routine Preparing for winter freeze risk Catching leaks while they are still small Every month Every season Every year After any incident"
+ },
+ {
+  "title": "How Much Does Pipe Repair Cost?",
+  "url": "/guides/cost/pipe-repair-cost/",
+  "category": "Plumbing Cost Guides",
+  "description": "Pipe repair cost depends on access, material, damage extent and urgency, which is why honest guidance explains the factors instead of quoting a universal.",
+  "keywords": "Comparing quotes for a leaking or damaged pipe Understanding why access changes the price so much Deciding between repair and section replacement Type of plumbing issue Accessibility Material requirements Labour and complexity Location and timing"
+ },
+ {
+  "title": "What Does Water Heater Installation Cost?",
+  "url": "/guides/cost/water-heater-installation-cost/",
+  "category": "Plumbing Cost Guides",
+  "description": "Water heater installation cost is driven by system type, capacity, energy supply changes and code-related safety work.",
+  "keywords": "Comparing tank and tankless installation quotes Understanding energy supply upgrade costs Budgeting for safety components and disposal System type and capacity Energy supply Installation complexity Safety and compliance Removal and disposal"
+ },
+ {
+  "title": "How Much Does Drain Cleaning Cost?",
+  "url": "/guides/cost/drain-cleaning-cost/",
+  "category": "Plumbing Cost Guides",
+  "description": "Drain cleaning cost depends on blockage location, severity, method and whether inspection is included.",
+  "keywords": "Comparing drain cleaning quotes Deciding whether to add a camera inspection Understanding jetting versus snaking costs Blockage location Method required Access Inspection and reporting Urgency and timing"
+ },
+ {
+  "title": "What Affects Sewer Line Repair Costs?",
+  "url": "/guides/cost/sewer-line-repair-cost/",
+  "category": "Plumbing Cost Guides",
+  "description": "Sewer line repair costs are shaped by depth, length, method and reinstatement, and they vary too widely for a single honest figure.",
+  "keywords": "Comparing excavation, lining and bursting quotes Understanding depth and access cost drivers Budgeting for surface reinstatement Length and depth Repair method Access and obstacles Reinstatement Permits and responsibility"
+ },
+ {
+  "title": "10 Common Signs of a Hidden Water Leak",
+  "url": "/guides/articles/signs-of-a-hidden-water-leak/",
+  "category": "Latest Articles",
+  "description": "Hidden water leaks announce themselves indirectly: meter movement, damp, smells, sounds and bills.",
+  "keywords": "A water meter moving when every outlet is closed Damp patches, bubbling paint or warped flooring Musty smells from cupboards, walls or floors Start with the meter Narrow by isolation Use detection tools Repair and dry"
+ },
+ {
+  "title": "Tankless vs Traditional Water Heaters",
+  "url": "/guides/articles/tankless-vs-traditional-water-heaters/",
+  "category": "Latest Articles",
+  "description": "Tankless and traditional tank water heaters differ in how they store energy, handle peak demand and cost to install and run.",
+  "keywords": "Hot water running out during peak use Limited space for a storage tank Comparing installation and running costs Peak demand behaviour Energy use Maintenance Total cost"
+ },
+ {
+  "title": "What Causes Low Water Pressure?",
+  "url": "/guides/articles/what-causes-low-water-pressure/",
+  "category": "Latest Articles",
+  "description": "Low water pressure can come from the public supply, the incoming pipe, internal restrictions or a single fixture.",
+  "keywords": "Weak flow at every fixture in the home One tap or shower performing worse than the rest Pressure dropping when a second outlet opens Check scope first Inspect aerators and filters Confirm valves are open Measure pressure"
+ },
+ {
+  "title": "How to Recognize a Burst Pipe",
+  "url": "/guides/articles/how-to-recognize-a-burst-pipe/",
+  "category": "Latest Articles",
+  "description": "A burst pipe is not always a dramatic spray: some splits leak into wall cavities or under floors for hours before showing.",
+  "keywords": "Water appearing where no fixture explains it A sudden pressure drop with running-water sounds Wet patches spreading across ceilings or walls Recognise the pattern Isolate fast Protect electrics Repair and inspect"
+ },
+ {
+  "title": "Why Are Your Drains Clogging?",
+  "url": "/guides/articles/why-are-your-drains-clogging/",
+  "category": "Latest Articles",
+  "description": "Drains clog for identifiable reasons: grease, hair, scale, roots and structural defects each leave different evidence.",
+  "keywords": "Slow drainage that keeps returning after clearing Gurgling and smells from plug holes Several fixtures backing up together Grease and soap build-up Hair and debris Roots and structural defects Poor falls and venting"
+ },
+ {
+  "title": "What Homeowners Should Know About Sewer Lines",
+  "url": "/guides/articles/what-homeowners-should-know-about-sewer-lines/",
+  "category": "Latest Articles",
+  "description": "The sewer line is the least visible and most consequential pipe in a property.",
+  "keywords": "Multiple fixtures draining slowly or backing up Sewage odours indoors or in the garden Lush grass or settlement over the sewer route Ownership and responsibility Warning signs Camera inspection Repair options"
+ },
+ {
+  "title": "What are the common signs of a leaking pipe?",
+  "url": "/faqs/",
+  "category": "Plumbing FAQs",
+  "description": "Damp patches, staining, musty smells, a drop in pressure, the sound of running water when outlets are closed, and a water meter that moves with everything.",
+  "keywords": "What are the common signs of a leaking pipe?"
+ },
+ {
+  "title": "When should a water heater be replaced?",
+  "url": "/faqs/",
+  "category": "Plumbing FAQs",
+  "description": "When the tank leaks from its body, corrosion is advanced, repairs repeat in a short period, or capacity no longer meets household demand.",
+  "keywords": "When should a water heater be replaced?"
+ },
+ {
+  "title": "What causes low water pressure?",
+  "url": "/faqs/",
+  "category": "Plumbing FAQs",
+  "description": "Supply limits, partly closed valves, scaled pipework, blocked aerators or filters, and undersized incoming pipework are the usual causes.",
+  "keywords": "What causes low water pressure?"
+ },
+ {
+  "title": "How can I prevent clogged drains?",
+  "url": "/faqs/",
+  "category": "Plumbing FAQs",
+  "description": "Use drain covers, keep cooking fat out of sinks, avoid flushing wipes, and clear hair from bathroom wastes regularly.",
+  "keywords": "How can I prevent clogged drains?"
+ },
+ {
+  "title": "What is the difference between tank and tankless water heaters?",
+  "url": "/faqs/",
+  "category": "Plumbing FAQs",
+  "description": "Tank systems store heated water ready for peak demand, with some standby heat loss.",
+  "keywords": "What is the difference between tank and tankless water heaters?"
+ },
+ {
+  "title": "What causes sewer line problems?",
+  "url": "/faqs/",
+  "category": "Plumbing FAQs",
+  "description": "Root invasion, displaced or cracked joints, ground movement, grease build-up and age-related material failure.",
+  "keywords": "What causes sewer line problems?"
+ },
+ {
+  "title": "When should I contact an emergency plumber?",
+  "url": "/faqs/",
+  "category": "Plumbing FAQs",
+  "description": "When water is uncontrolled, sewage is backing up, or a leak threatens electrics or the structure.",
+  "keywords": "When should I contact an emergency plumber?"
+ },
+ {
+  "title": "How can I detect hidden water leaks?",
+  "url": "/faqs/",
+  "category": "Plumbing FAQs",
+  "description": "Start with the meter test: close all outlets, note the reading, wait, and check again.",
+  "keywords": "How can I detect hidden water leaks?"
+ },
+ {
+  "title": "What causes water heater leaks?",
+  "url": "/faqs/",
+  "category": "Plumbing FAQs",
+  "description": "Failed fittings, valves and relief discharge are repairable; a leak from the tank body usually means the lining has corroded through and replacement is needed.",
+  "keywords": "What causes water heater leaks?"
+ },
+ {
+  "title": "How often should plumbing systems be inspected?",
+  "url": "/faqs/",
+  "category": "Plumbing FAQs",
+  "description": "A homeowner visual check each season, water heater servicing about once a year, and professional inspection when symptoms appear or before buying a property.",
+  "keywords": "How often should plumbing systems be inspected?"
+ },
+ {
+  "title": "Plumbing Services",
+  "url": "/services/",
+  "category": "Services",
+  "description": "All plumbing services: pipes, water heaters, emergency guidance and fixtures.",
+  "keywords": "Plumbing Services"
+ },
+ {
+  "title": "Water Systems",
+  "url": "/water-systems/",
+  "category": "Water Systems",
+  "description": "Heaters, filtration, pressure, supply and hot water systems.",
+  "keywords": "Water Systems"
+ },
+ {
+  "title": "Drainage & Sewer",
+  "url": "/drainage-sewer/",
+  "category": "Drainage & Sewer",
+  "description": "Drain cleaning, sewer lines, inspection and stormwater.",
+  "keywords": "Drainage & Sewer"
+ },
+ {
+  "title": "Plumbing Projects",
+  "url": "/projects/",
+  "category": "Projects",
+  "description": "Residential, commercial, bathroom, kitchen and drainage project scopes.",
+  "keywords": "Plumbing Projects"
+ },
+ {
+  "title": "Guides & Resources",
+  "url": "/guides/",
+  "category": "Guides",
+  "description": "Maintenance, heater, pipe, drainage and emergency guides.",
+  "keywords": "Guides & Resources"
+ },
+ {
+  "title": "Plumbing Cost Guides",
+  "url": "/guides/cost/",
+  "category": "Cost Guides",
+  "description": "What drives plumbing costs, without fabricated prices.",
+  "keywords": "Plumbing Cost Guides"
+ },
+ {
+  "title": "Latest Articles",
+  "url": "/guides/latest-articles/",
+  "category": "Articles",
+  "description": "Recent plumbing guides for homeowners.",
+  "keywords": "Latest Articles"
+ },
+ {
+  "title": "Get a Plumbing Quote",
+  "url": "/get-a-quote/",
+  "category": "Quote",
+  "description": "Prepare a plumbing enquiry summary.",
+  "keywords": "Get a Plumbing Quote"
+ },
+ {
+  "title": "About Us",
+  "url": "/about/",
+  "category": "Company",
+  "description": "About this plumbing information resource.",
+  "keywords": "About Us"
+ },
+ {
+  "title": "Contact Us",
+  "url": "/contact/",
+  "category": "Company",
+  "description": "Contact information status.",
+  "keywords": "Contact Us"
+ }
+]

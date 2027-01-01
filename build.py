@@ -7,6 +7,11 @@ intentionally not faked here. See README.md and docs/PRD.md.
 """
 import html, json, os, re, shutil
 from data import IMAGES, PAGES
+from articles_20270101 import ARTICLES as NEW_ARTICLES
+for _a in NEW_ARTICLES:
+    PAGES.append(dict(path=f"guides/articles/{_a['slug']}", title=_a['title'], cat=_a['cat'],
+                      img=_a['img'], intro=_a['intro'], signs=[], options=[], faqs=_a['faqs'],
+                      kind="article", desc=_a['meta'], rich=_a))
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 BASE = "https://plumbing-water-systems.vercel.app"
@@ -194,7 +199,9 @@ def breadcrumbs(trail):
 
 def card(path, cta="Explore Service", cat_label=None):
     p = BY_PATH[path]
-    return (f'<article class="card reveal"><a class="card-media" href="/{path}/">{img_tag(p["img"], 800)}</a>'
+    media = (f'<img src="/assets/thumbs/{p["rich"]["slug"]}.svg" alt="{esc(p["rich"]["alt"])}" width="1200" height="900" style="aspect-ratio:4/3" loading="lazy" decoding="async">'
+             if p.get("rich") else img_tag(p["img"], 800))
+    return (f'<article class="card reveal"><a class="card-media" href="/{path}/">{media}</a>'
             f'<div class="card-body"><span class="card-cat">{esc(cat_label or p["cat"])}</span>'
             f'<h3><a href="/{path}/">{esc(p["title"])}</a></h3><p>{esc(first_sentence(p["intro"], 130))}</p>'
             f'<a class="card-link" href="/{path}/">{cta} <span aria-hidden="true">&rarr;</span></a></div></article>')
@@ -228,7 +235,80 @@ PROCESS = {
                 ("Test and document", "Full functional testing, valve labelling and a handover walkthrough.")],
 }
 
+def slugify(text):
+    return re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")
+
+def render_table(t):
+    head = "".join(f'<th scope="col">{esc(h)}</th>' for h in t["headers"])
+    rows = "".join("<tr>" + "".join(f"<td>{esc(c)}</td>" for c in r) + "</tr>" for r in t["rows"])
+    return (f'<div class="table-wrap"><table><caption>{esc(t["caption"])}</caption>'
+            f'<thead><tr>{head}</tr></thead><tbody>{rows}</tbody></table></div>')
+
+def rich_article_page(p):
+    a = p["rich"]; path, title = p["path"], p["title"]
+    crumbs, crumb_schema = breadcrumbs([("Latest Articles", "/guides/latest-articles/"), (title, f"/{path}/")])
+    toc_items = "".join(f'<li><a href="#{slugify(s["h"])}">{esc(s["h"])}</a></li>' for s in a["sections"])
+    toc_items += '<li><a href="#worked-example">Worked example</a></li><li><a href="#sources-checked">Sources checked</a></li><li><a href="#faqs">Frequently asked questions</a></li>'
+    secs = ""
+    for s in a["sections"]:
+        secs += f'<h2 id="{slugify(s["h"])}">{esc(s["h"])}</h2>'
+        secs += "".join(f"<p>{esc(x)}</p>" for x in s["paras"])
+        if s["bullets"]:
+            secs += '<ul class="check-list">' + "".join(f"<li>{esc(b)}</li>" for b in s["bullets"]) + "</ul>"
+        if s["table"]:
+            secs += render_table(s["table"])
+    faqs = faq_accordion(a["faqs"])
+    links = "".join(f'<li><a href="/{u}/">{esc(t)}</a></li>' for u, t in a["links"])
+    sources = "".join(f'<li><a href="{esc(u)}" rel="noopener">{esc(n)}</a></li>' for n, u in a["sources"])
+    related = [q["path"] for q in PAGES if q.get("rich") and q["path"] != path][:4]
+    related_cards = "".join(card(r, "Read More") for r in related)
+    schema = [crumb_schema,
+        {"@context": "https://schema.org", "@type": "Article", "headline": title,
+         "description": a["meta"], "image": f"{BASE}/assets/thumbs/{a['slug']}.svg",
+         "datePublished": "2027-01-01", "dateModified": "2027-01-01",
+         "author": {"@type": "Organization", "name": BRAND},
+         "publisher": {"@type": "Organization", "name": BRAND},
+         "mainEntityOfPage": f"{BASE}/{path}/"},
+        {"@context": "https://schema.org", "@type": "FAQPage",
+         "mainEntity": [{"@type": "Question", "name": q,
+                         "acceptedAnswer": {"@type": "Answer", "text": x}} for q, x in a["faqs"]]}]
+    body = f"""<section class="page-hero"><div class="wrap">{crumbs}
+<span class="eyebrow">{esc(p["cat"])}</span><h1>{esc(title)}</h1><p class="lead">{esc(a["intro"])}</p>
+<p class="card-meta">By {BRAND} editorial team &middot; Published 1 January 2027 &middot; United States locality, metric conversions shown</p>
+<div class="hero-ctas"><a class="btn btn-accent" href="/get-a-quote/">Prepare a Plumbing Enquiry</a>
+<a class="btn btn-ghost" href="/guides/latest-articles/">Back to Latest Articles</a></div></div></section>
+<section class="section"><div class="wrap split">
+<div class="prose reveal">
+<div class="quick-answer"><h2>Quick answer</h2><p>{esc(a["quick"])}</p></div>
+<figure class="article-thumb"><img src="/assets/thumbs/{a['slug']}.svg" alt="{esc(a["alt"])}" width="1200" height="900" fetchpriority="high" decoding="async">
+<figcaption>{esc(a["alt"])}. Original illustration for this article.</figcaption></figure>
+<h2>At a glance</h2>{render_table(a["glance"])}
+<details class="toc"><summary>Table of Contents <span class="toc-arrow" aria-hidden="true">+</span></summary>
+<nav aria-label="Table of contents"><ul>{toc_items}</ul></nav></details>
+{secs}
+<h2 id="worked-example">Worked example</h2><div class="worked"><p>{esc(a["example"])}</p></div>
+<h2>Safety and professional limits</h2>
+<p>Isolate water and, where relevant, power before opening any plumbing system. Gas, electrical, sewage and concealed pipework belong with qualified professionals. Emergency content on this site is first-step information only and does not claim availability. Cost content explains drivers only and publishes no prices.</p>
+<h2 id="sources-checked">Sources checked</h2>
+<p>Checked against the sources below on 1 January 2027. Figures in this article are attributed in the text to their source.</p>
+<ul class="source-list">{sources}</ul>
+<h2>Related reading</h2><ul class="source-list">{links}</ul>
+</div>
+<aside class="side reveal"><figure class="side-img">{img_tag(p["img"], 1000, eager=True)}<figcaption>{esc(IMAGES[p["img"]][1])}. Illustrative photo: Pexels.</figcaption></figure>
+<div class="side-box"><h3>Planning this work?</h3><p>Describe the job and prepare an enquiry summary you can share with a qualified local plumber. The form prepares a copyable summary only.</p>
+<a class="btn btn-primary" href="/get-a-quote/">Get a Plumbing Quote</a>
+<a class="side-link" href="/search/">Search services and guides</a></div></aside>
+</div></section>
+<section class="section section-alt"><div class="wrap narrow">{section_head("Questions", "Frequently asked questions")}
+<div class="faq-list" id="faqs">{faqs}</div></div></section>
+<section class="section"><div class="wrap">{section_head("Keep exploring", "More new plumbing guides")}
+<div class="grid grid-4">{related_cards}</div></div></section>"""
+    return shell(a["seo"], a["meta"], path, body, schema=schema, og_img=p["img"])
+
+
 def detail_page(p):
+    if p.get("rich"):
+        return rich_article_page(p)
     path, title = p["path"], p["title"]
     hub_label, hub = HUB_OF.get(path, ("Guides & Resources", "guides"))
     if path.startswith("guides/cost/"): hub_label, hub = "Plumbing Cost Guides", "guides/cost"
@@ -402,13 +482,12 @@ def homepage():
                         f'<h3><a href="/{p}/">{esc(t)}</a></h3><p>{esc(d)}</p>'
                         f'<a class="card-link" href="/{p}/">Read the guide <span aria-hidden="true">&rarr;</span></a></div></article>'
                         for t, d, p in tips)
-    articles6 = ["guides/articles/signs-of-a-hidden-water-leak", "guides/articles/tankless-vs-traditional-water-heaters",
-                 "guides/articles/what-causes-low-water-pressure", "guides/articles/how-to-recognize-a-burst-pipe",
-                 "guides/articles/why-are-your-drains-clogging", "guides/articles/what-homeowners-should-know-about-sewer-lines"]
+    articles6 = [f"guides/articles/{a['slug']}" for a in NEW_ARTICLES[:6]]
     article_html = ""
     for p in articles6:
         pg = BY_PATH[p]
-        article_html += (f'<article class="card reveal"><a class="card-media" href="/{p}/">{img_tag(pg["img"], 800)}</a>'
+        _media = (f'<img src="/assets/thumbs/{pg["rich"]["slug"]}.svg" alt="{esc(pg["rich"]["alt"])}" width="1200" height="900" style="aspect-ratio:4/3" loading="lazy" decoding="async">' if pg.get("rich") else img_tag(pg["img"], 800))
+        article_html += (f'<article class="card reveal"><a class="card-media" href="/{p}/">{_media}</a>'
                          f'<div class="card-body"><span class="card-cat">{esc(pg["cat"])}</span>'
                          f'<h3><a href="/{p}/">{esc(pg["title"])}</a></h3><p>{esc(first_sentence(pg["intro"], 120))}</p>'
                          f'<p class="card-meta">By {BRAND} editorial team &middot; 1 January 2027</p>'
@@ -685,7 +764,7 @@ def build_all():
     pages["guides/cost"] = hub_page("guides/cost", "Plumbing Cost Guides", "Cost Guides",
         "Understand plumbing costs before starting your project. These guides explain cost factors honestly and publish no fabricated prices or averages.",
         "wrench_closeup", cost_paths, "Read Guide")
-    article_paths = [p["path"] for p in PAGES if p["path"].startswith("guides/articles/")]
+    article_paths = [p["path"] for p in reversed(PAGES) if p["path"].startswith("guides/articles/")]
     pages["guides/latest-articles"] = hub_page("guides/latest-articles", "Latest Articles", "Latest Articles",
         "Recent plumbing guides for homeowners: hidden leaks, water heaters, pressure problems, burst pipes, clogged drains and sewer lines.",
         "faucet_droplets", article_paths, "Read More")

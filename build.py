@@ -7,8 +7,9 @@ intentionally not faked here. See README.md and docs/PRD.md.
 """
 import html, json, os, re, shutil
 from data import IMAGES, PAGES
-from articles_20270101 import ARTICLES as NEW_ARTICLES
-for _a in NEW_ARTICLES:
+from articles_20270101 import ARTICLES as ARTICLES_20270101
+from articles_20270102 import ARTICLES as NEW_ARTICLES
+for _a in NEW_ARTICLES + ARTICLES_20270101:
     PAGES.append(dict(path=f"guides/articles/{_a['slug']}", title=_a['title'], cat=_a['cat'],
                       img=_a['img'], intro=_a['intro'], signs=[], options=[], faqs=_a['faqs'],
                       kind="article", desc=_a['meta'], rich=_a))
@@ -265,7 +266,7 @@ def rich_article_page(p):
     schema = [crumb_schema,
         {"@context": "https://schema.org", "@type": "Article", "headline": title,
          "description": a["meta"], "image": f"{BASE}/assets/thumbs/{a['slug']}.svg",
-         "datePublished": "2027-01-01", "dateModified": "2027-01-01",
+         "datePublished": a.get("date","2027-01-01"), "dateModified": a.get("date","2027-01-01"),
          "author": {"@type": "Organization", "name": BRAND},
          "publisher": {"@type": "Organization", "name": BRAND},
          "mainEntityOfPage": f"{BASE}/{path}/"},
@@ -274,7 +275,7 @@ def rich_article_page(p):
                          "acceptedAnswer": {"@type": "Answer", "text": x}} for q, x in a["faqs"]]}]
     body = f"""<section class="page-hero"><div class="wrap">{crumbs}
 <span class="eyebrow">{esc(p["cat"])}</span><h1>{esc(title)}</h1><p class="lead">{esc(a["intro"])}</p>
-<p class="card-meta">By {BRAND} editorial team &middot; Published 1 January 2027 &middot; United States locality, metric conversions shown</p>
+<p class="card-meta">By {BRAND} editorial team &middot; Published {esc(a.get("date_label","1 January 2027"))} &middot; United States locality, metric conversions shown</p>
 <div class="hero-ctas"><a class="btn btn-accent" href="/get-a-quote/">Prepare a Plumbing Enquiry</a>
 <a class="btn btn-ghost" href="/guides/latest-articles/">Back to Latest Articles</a></div></div></section>
 <section class="section"><div class="wrap split">
@@ -290,7 +291,7 @@ def rich_article_page(p):
 <h2>Safety and professional limits</h2>
 <p>Isolate water and, where relevant, power before opening any plumbing system. Gas, electrical, sewage and concealed pipework belong with qualified professionals. Emergency content on this site is first-step information only and does not claim availability. Cost content explains drivers only and publishes no prices.</p>
 <h2 id="sources-checked">Sources checked</h2>
-<p>Checked against the sources below on 1 January 2027. Figures in this article are attributed in the text to their source.</p>
+<p>Checked against the sources below on {esc(a.get("date_label","1 January 2027"))}. Figures in this article are attributed in the text to their source.</p>
 <ul class="source-list">{sources}</ul>
 <h2>Related reading</h2><ul class="source-list">{links}</ul>
 </div>
@@ -490,7 +491,7 @@ def homepage():
         article_html += (f'<article class="card reveal"><a class="card-media" href="/{p}/">{_media}</a>'
                          f'<div class="card-body"><span class="card-cat">{esc(pg["cat"])}</span>'
                          f'<h3><a href="/{p}/">{esc(pg["title"])}</a></h3><p>{esc(first_sentence(pg["intro"], 120))}</p>'
-                         f'<p class="card-meta">By {BRAND} editorial team &middot; 1 January 2027</p>'
+                         f'<p class="card-meta">By {BRAND} editorial team &middot; {esc(pg["rich"].get("date_label","1 January 2027"))}</p>'
                          f'<a class="card-link" href="/{p}/">Read More <span aria-hidden="true">&rarr;</span></a></div></article>')
     why = [
         ("Recognize Plumbing Problems", "Spot warning signs early, when fixes are smaller, cheaper and less disruptive."),
